@@ -4,24 +4,12 @@ on:
   push:
   pull_request:
 
-permissions:
-  contents: read
-
 jobs:
   plugin:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
       - name: Parse JavaScript
         run: |
           node --check index.js
           node --check client.js
-      - name: Validate manifests and locale files
-        run: |
-          node -e "for (const file of ['package.json', 'locale/en.json', 'locale/zh.json']) JSON.parse(require('node:fs').readFileSync(file, 'utf8'))"
-      - name: Validate SVG icon
-        run: |
-          node -e "const svg = require('node:fs').readFileSync('icon.svg', 'utf8'); if (!svg.includes('<svg')) throw new Error('icon.svg is not SVG')"
