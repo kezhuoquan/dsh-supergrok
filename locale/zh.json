@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "SuperGrok",
+    "description": "使用 SuperGrok 或 X Premium 账号登录，并在模型选择器中使用 Grok 模型。打开“设置 → 模型”，使用 SuperGrok 卡片登录：登录走 xAI 的设备码流程，无需 API 密钥。卡片会显示验证码和需要打开的 xAI 页面，随后显示登录状态，并把 xAI 提供商路由写入本地配置。凭据保存在 DeepSeek Harness 凭据库中，可随时退出登录清除。需要 Web 配置默认挂载的 llm-pi-ai 模型适配器。"
+  }
+}

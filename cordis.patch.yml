@@ -1,0 +1,5 @@
+# Host half of the SuperGrok plugin: the authenticated web routes the Models
+# page uses to start and observe xAI's device-code sign-in.
+- insert:
+    - id: supergrok
+      name: '@local/dsh-supergrok'

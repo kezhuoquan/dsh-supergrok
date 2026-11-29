@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "SuperGrok",
+    "description": "Sign in with a SuperGrok or X Premium account and use Grok models in the model picker. Open Settings → Models and use the SuperGrok card; the sign-in runs xAI's device-code flow, so no API key is needed. The card shows the code and the xAI page to open, then reports the signed-in state and adds the xAI provider route to the local profile. The credential is stored in the DeepSeek Harness credential store and can be removed with Sign out. Requires the llm-pi-ai model adapter that the Web profile mounts by default."
+  }
+}
